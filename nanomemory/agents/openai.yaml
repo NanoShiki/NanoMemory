@@ -1,0 +1,4 @@
+interface:
+  display_name: "NanoMemory"
+  short_description: "Markdown memory tools for agent skills"
+  default_prompt: "Use $nanomemory to remember project progress, user preferences, and searchable long-term notes."
